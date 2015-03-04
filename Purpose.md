@@ -1,0 +1,1 @@
+Firo stands for Final Interaction - Real Operation. This is the most safest Operating System You could buy. There are no files, so noone can put a virus to Your PC. No Internet connection. Now You think "That is bad, no files, no internet." and You are right. These things Firo OS doesn´t support, because it won´t be safe OS anymore.
